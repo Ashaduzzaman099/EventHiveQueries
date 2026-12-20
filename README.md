@@ -2,7 +2,7 @@
 
 > **B8A3 · Batch 8 · Assignment 3 · PostgreSQL**
 
-## Project Overview
+## Overview
 
 EventHive is a PostgreSQL database project for managing users, events, and ticket bookings.
 
