@@ -47,17 +47,16 @@ ORDER BY date ASC, id ASC;
 
 
 -- Query 4: 
-
 SELECT
     e.id AS event_id,
     e.title,
-    COUNT(b.id) AS confirmed_bookings,
+    COUNT(*) AS confirmed_bookings,
     SUM(b.tickets_booked) AS tickets_sold,
     SUM(b.total_price) AS revenue
-FROM events AS e
-INNER JOIN bookings AS b
-    ON e.id = b.event_id
+FROM bookings AS b
+JOIN events AS e
+    ON b.event_id = e.id
 WHERE b.status = 'confirmed'
 GROUP BY e.id, e.title
-HAVING COUNT(b.id) > 2
-ORDER BY revenue DESC, e.id ASC;
+HAVING COUNT(*) > 2
+ORDER BY SUM(b.total_price) DESC, e.id ASC;
