@@ -130,10 +130,16 @@ All four SQL queries are written in `queries.sql`, in order, with comments.
 - SQL reports using JOIN, NOT EXISTS, WHERE, GROUP BY, HAVING, COUNT, and SUM.
 
 ---
+## GitHub Repository
+
+**Repository Link:** [EventHiveQueries on GitHub](https://github.com/Ashaduzzaman099/EventHiveQueries)
+## ER Diagram
+
+**Diagram Link:** [View EventHive ER Diagram](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=modern&highlight=0000ff&edit=_blank&layers=1&nav=1&title=EventHiveER.drawio&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D11ZQqW2MQqDbgKOQAoa-MbOisWGQwUCsY%26export%3Ddownload)
 
 ## Viva Video
 
-**Submission Link:** Add your Google Drive or YouTube video link here.
+**Submission Link:** [Watch Viva Video](https://drive.google.com/file/d/1Dzck_FLGkpDxArEN7RFKt1jY0qb1J_7K/view?usp=drivesdk)
 
 ---
 
